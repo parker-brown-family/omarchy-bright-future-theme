@@ -7,14 +7,14 @@ light sources, not paint. Text warms as it brightens, as if the magenta were
 doing the lighting; gaps and wallpaper sit a layer darker than the windows,
 so the terminals read as lit panes above the scene.
 
-![Bright Future: the bar over Night Shift, magenta aurora above a night-lit Earth and an eclipse](preview.png)
+![Bright Future: Low Orbit, magenta aurora above a night-lit Earth and an eclipse, with the palette card in the corner](preview.png)
 
 ![Bright Future, applied](screenshots/terminals.png)
 
 The terminal capture is real and reproducible: [`bin/shoot-terminals`](https://github.com/parker-brown-family/omarchy-bright-future-tools/blob/main/bin/shoot-terminals)
 stages fastfetch, the omarchy palette preview and btop on a spare workspace
 and shoots the monitor. `preview.png`, the picture theme listings show, is the
-wallpaper itself under the bar, so the art leads.
+wallpaper art with a small palette card in the corner, so the art leads.
 
 ## Install
 
