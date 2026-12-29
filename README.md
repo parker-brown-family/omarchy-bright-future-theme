@@ -7,14 +7,14 @@ light sources, not paint. Text warms as it brightens, as if the magenta were
 doing the lighting; gaps and wallpaper sit a layer darker than the windows,
 so the terminals read as lit panes above the scene.
 
-![Bright Future: Low Orbit, magenta aurora above a night-lit Earth and an eclipse, with the palette card in the corner](preview.png)
+![Bright Future: Low Orbit, magenta aurora above a night-lit Earth and an eclipse, with a small Terminal Delight window, the palette card and a system monitor in deep indigo and magenta](preview.png)
 
 ![Bright Future, applied](screenshots/terminals.png)
 
-The terminal capture is real and reproducible: [`bin/shoot-terminals`](https://github.com/parker-brown-family/omarchy-bright-future-tools/blob/main/bin/shoot-terminals)
+Both are real desktop captures. The second is reproducible: [`bin/shoot-terminals`](https://github.com/parker-brown-family/omarchy-bright-future-tools/blob/main/bin/shoot-terminals)
 stages fastfetch, the omarchy palette preview and btop on a spare workspace
-and shoots the monitor. `preview.png`, the picture theme listings show, is the
-wallpaper art with a small palette card in the corner, so the art leads.
+and shoots the monitor. `preview.png`, the picture theme listings show, is a
+smaller set of windows in the corners, so the art leads.
 
 ## Install
 
@@ -86,7 +86,7 @@ art (needs librsvg and ImageMagick).
 
 ## Tools
 
-The scripts that render the wallpapers and shoot the preview live in their own
+The scripts that render the wallpapers and shoot the terminals live in their own
 repository, [omarchy-bright-future-tools](https://github.com/parker-brown-family/omarchy-bright-future-tools), because a theme
 carries no code. Clone it beside this one and the scripts find this checkout
 themselves.
